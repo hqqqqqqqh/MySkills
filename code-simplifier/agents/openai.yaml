@@ -1,0 +1,4 @@
+interface:
+  display_name: "Python Code Simplifier"
+  short_description: "Simplify recent Python code without changing behavior"
+  default_prompt: "Use $code-simplifier to simplify the recently modified Python code while preserving exact behavior."

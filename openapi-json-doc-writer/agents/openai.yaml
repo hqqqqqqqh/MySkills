@@ -1,0 +1,4 @@
+interface:
+  display_name: "OpenAPI JSON Writer"
+  short_description: "Generate validated OpenAPI 3.0 JSON API docs"
+  default_prompt: "Use $openapi-json-doc-writer to generate a validated OpenAPI 3.0 JSON API document from the interface code."
